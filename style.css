@@ -393,3 +393,11 @@ section {
     transform: translateY(-6px);
     box-shadow: 0 8px 20px rgba(0,0,0,0.18);
 }
+/* Project Title Styling */
+.project-card h3 {
+    color: #123c69;
+    font-size: 21px;
+    margin-top: 10px;
+    margin-bottom: 12px;
+    font-weight: bold;
+}
