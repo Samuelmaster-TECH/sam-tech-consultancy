@@ -401,3 +401,10 @@ section {
     margin-bottom: 12px;
     font-weight: bold;
 }
+/* Project Description Styling */
+.project-card p {
+    color: #555;
+    font-size: 15px;
+    line-height: 1.7;
+    margin-top: 10px;
+}
