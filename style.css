@@ -510,6 +510,38 @@ section {
     }
 }
 
+/* Get a Free Quote Section */
+.quote-section {
+    padding: 70px 20px;
+    background-color: #f4f7fb;
+    text-align: center;
+}
+
+.quote-section h2 {
+    color: #123c69;
+    margin-bottom: 15px;
+}
+
+.quote-section p {
+    color: #555;
+    margin-bottom: 25px;
+}
+
+.quote-section .contact-form {
+    max-width: 600px;
+    margin: auto;
+}
+
+.quote-section select {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 16px;
+    background-color: white;
+}
+
 .whatsapp-float:hover {
     background-color: #128C7E;
     transform: scale(1.05);
