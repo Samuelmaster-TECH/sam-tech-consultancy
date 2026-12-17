@@ -273,7 +273,7 @@ footer p {
 }
 .contact a[href*="wa.me"] {
     display: inline-block;
-    background-color: #128C7E;
+    background-color: #0B6B5E;
     color: white;
     padding: 12px 20px;
     border-radius: 6px;
@@ -442,7 +442,7 @@ section {
     position: fixed;
     bottom: 25px;
     right: 25px;
-    background-color: #128C7E;
+    background-color: #0B6B5E;
     color: white;
     padding: 14px 22px;
     border-radius: 50px;
