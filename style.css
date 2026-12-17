@@ -314,20 +314,6 @@ footer {
 footer p {
     margin: 8px 0;
     font-size: 14px;
-flex-direction: row;
-
-    nav a {
-        display: block;
-        padding: 12px;
-    }
-
-    section {
-        padding: 20px 15px;
-    }
-
-    footer {
-        padding: 20px 10px;
-    }
 }
 /* Projects Section */
 .projects {
