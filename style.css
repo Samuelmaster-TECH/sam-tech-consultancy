@@ -547,3 +547,21 @@ section {
     transform: scale(1.05);
 }
 
+/* WhatsApp Quote Button */
+.quote-whatsapp {
+    display: inline-block;
+    background-color: #0B6B5E;
+    color: white;
+    padding: 14px 22px;
+    margin-top: 20px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+.quote-whatsapp:hover {
+    background-color: #084C43;
+}
+
+
